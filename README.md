@@ -1,7 +1,7 @@
 # EXP-LUNA-002 | Lunar Phases
 
 **Estado:** expediente de investigación en construcción  
-**Versión documental:** 0.1.0  
+**Versión documental:** 0.2.0  
 **Hipótesis:** comparar una historia lunar convencional de impactos, diferenciación y evolución mareal (H₀) con la hipótesis alternativa de fragmentación y reacumulación global posterior a la formación lunar (H₁).
 
 ## Propósito
@@ -13,15 +13,20 @@ Este repositorio conserva la trazabilidad de la investigación: pregunta inicial
 - **Metodología:** DAG de cuatro capas y filtro F-CM-001 definidos.
 - **Caso 1:** Apollo 17, muestra 72255, brecha de fundido de impacto con clasto Civet Cat norite. Clasificación provisional Nivel 1.
 - **Caso 2:** Apollo 16, brecha de regolito 65745,7. Clasificación provisional Nivel 1.
-- **Caso 3:** meteorito lunar independiente, aún por seleccionar.
-- **Pendientes:** cotejo de suplementos y datos puntuales, conciliación de masa de 72255, selección y auditoría del meteorito.
+- **Caso 3:** meteorito lunar SaU 169, con relación publicada con brechas Apollo 12; no se cuenta como región/evento independiente sin resolver pairing y procedencia.
+- **Modelo candidato:** H1-CAND-01, fragmentación posterior a la formación lunar y reacreción, aún sin contraste discriminante.
+- **Plantillas:** F-CM-001-A (estructura/dinámica global) y F-CM-001-B (isótopos/mineralogía).
+- **Pendientes:** cotejo de suplementos y datos puntuales, conciliación de masa de 72255, auditoría de SaU 169 y restricciones dinámicas.
 
 ## Estructura
 
 - `docs/origen-y-pregunta.md`: inicio, motivación y alcance.
 - `methodology/dag-v0.1.md`: arquitectura del grafo y reglas de inferencia.
 - `methodology/F-CM-001.md`: filtro de convergencia multiescala.
-- `samples/`: expedientes por muestra.
+- `docs/modelo-candidato-H1-CAND-01.md`: mecanismo y predicciones obligatorias de H₁.
+- `docs/estado-hipotesis-plantillas.md`: estado consolidado y registro de casos.
+- `templates/`: plantillas de discriminación geofísica y mineralógica.
+- `samples/`: expedientes por muestra, incluido SaU 169 en `samples/meteoritos-lunares/`.
 - `data/registro-evidencias.csv`: registro compacto de afirmaciones y estados.
 - `sources/bibliografia.md`: fuentes y alcance documental.
 - `article/esquema-substack.md`: posible estructura de divulgación.
