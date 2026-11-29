@@ -1,0 +1,9 @@
+id,material_o_contexto,observacion_o_afirmacion,valor,metodo_o_reloj,fuente,estado,limite_de_inferencia
+"LUNA-72255-001","72255 Civet Cat norite","edad de cristalización interpretada de circones","4460 ± 31 Ma","U-Pb NanoSIMS","Zhang et al. 2021 DOI 10.1016/j.gca.2021.03.012","VERIFICADO según resumen del artículo; suplemento PENDIENTE","No fecha formación de brecha ni fragmentación global"
+"LUNA-72255-002","72255 fosfatos en tres secciones","edad media Pb-Pb","3922 ± 5 Ma","Pb-Pb en fosfatos Ca","Thiessen et al. 2017 DOI 10.1111/maps.12814","VERIFICADO según artículo; datos puntuales/suplemento por cotejar","No es edad del circón Civet Cat ni prueba global"
+"LUNA-72255-003","72255 matriz/brecha","edad aproximada resumida","~3.8 Ga","Resumen de compendio","LPI Lunar Sample Compendium 72255","VERIFICADO como resumen del compendio; edad exacta PENDIENTE","No debe fusionarse con otras edades de métodos/materiales distintos"
+"LUNA-72255-004","72255","edad de exposición cósmica aproximada","~44 Ma","Exposición a rayos cósmicos","LPI Lunar Sample Compendium 72255","VERIFICADO como valor resumido","No fecha cristalización ni formación de brecha"
+"LUNA-72255-005","72255 masa","discrepancia entre compendio y artículo","461.2 g vs 2461 g","Inventario / texto de artículo","LPI Compendium y Thiessen et al. 2017","REQUIERE CONCILIACIÓN","No elegir una cifra sin resolver base de inventario"
+"LUNA-65745-001","65745.7 clasto 1","rango U-Pb de circones","4.08–3.38 Ga","U-Pb","Joy et al. 2020 DOI 10.1098/rsos.200236","PENDIENTE de cotejo de suplemento","No contar clastos como sitios independientes"
+"LUNA-65745-002","65745.7 clasto 2","rango U-Pb de circones","3.97–3.91 Ga","U-Pb","Joy et al. 2020 DOI 10.1098/rsos.200236","PENDIENTE de cotejo de suplemento","No prueba un episodio global"
+"LUNA-X-001","meteorito lunar","Tercer caso comparativo","no seleccionado","Por definir","Por definir","PENDIENTE","No asignar región lunar sin evidencia"
