@@ -28,3 +28,19 @@
 - Las fuentes no son intercambiables: un compendio puede resumir edades previas; un artículo puede reportar mediciones nuevas en un mineral específico.
 - No usar una edad sin identificar mineral, subunidad, método, incertidumbre y significado geológico.
 - La discrepancia de masa 461.2 g frente a 2461 g sigue abierta.
+
+
+## Meteorito lunar SaU 169
+
+5. **Gnos, E. et al. (2004).** “Pinpointing the source of a lunar meteorite: Implications for the evolution of the Moon.” *Science*, 305(5684), 657–659.
+   - DOI: https://doi.org/10.1126/science.1099397
+   - Usado para la secuencia de edades de impacto reportadas y la interpretación de vínculo con Imbrium/fuente Lalande.
+
+6. **Comparative zircon U–Pb geochronology (2012).** “Comparative zircon U–Pb geochronology of impact melt breccias from Apollo 12 and lunar meteorite SaU 169, and implications for the age of the Imbrium impact.”
+   - DOI: https://doi.org/10.1016/j.epsl.2011.12.014
+   - Reporta 3920 ± 13 Ma (2σ) para circones de SaU 169 y una edad similar en brechas Apollo 12; propone relación de unidad/evento, por lo que SaU 169 no debe contarse automáticamente como contexto geológico independiente.
+
+7. **Al-Kathiri, A. et al. (2007).** “The regolith portion of the lunar meteorite Sayh al Uhaymir 169.”
+   - https://journals.uair.arizona.edu/index.php/maps/article/viewFile/15533/15521
+   - Describe la litología de regolito adherida y la naturaleza compuesta del meteorito.
+
