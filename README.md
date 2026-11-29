@@ -16,6 +16,7 @@ Este repositorio conserva la trazabilidad de la investigación: pregunta inicial
 - **Caso 3:** meteorito lunar SaU 169, con relación publicada con brechas Apollo 12; no se cuenta como región/evento independiente sin resolver pairing y procedencia.
 - **Modelo candidato:** H1-CAND-01, fragmentación posterior a la formación lunar y reacreción, aún sin contraste discriminante.
 - **Balance dinámico:** especificación de restricciones físicas, conservación, arquitectura numérica y criterios de evaluación; sin parámetros ni simulaciones propios.
+- **Estructura interna:** modelo uniforme provisional de dos capas, con solución matemática para masa y momento de inercia; compatibilidad física con EOS y perfil térmico pendiente. Véase `docs/estructura-interna-two-layer-uniform-v0.1.md`.
 - **Plantillas:** F-CM-001-A (estructura/dinámica global) y F-CM-001-B (isótopos/mineralogía).
 - **Pendientes:** cotejo de suplementos y datos puntuales, conciliación de masa de 72255, auditoría de SaU 169 y parametrización dinámica.
 
@@ -26,6 +27,7 @@ Este repositorio conserva la trazabilidad de la investigación: pregunta inicial
 - `methodology/F-CM-001.md`: filtro de convergencia multiescala.
 - `docs/modelo-candidato-H1-CAND-01.md`: mecanismo y predicciones obligatorias de H₁.
 - `docs/balance-dinamico-H1-CAND-01.md`: balance físico y especificación de simulación para H1-CAND-01.
+- `docs/estructura-interna-two-layer-uniform-v0.1.md`: solución matemática provisional del modelo uniforme de dos capas.
 - `docs/estado-hipotesis-plantillas.md`: estado consolidado y registro de casos.
 - `templates/`: plantillas de discriminación geofísica y mineralógica.
 - `samples/`: expedientes por muestra, incluido SaU 169 en `samples/meteoritos-lunares/`.
